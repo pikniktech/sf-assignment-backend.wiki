@@ -3,7 +3,7 @@
 - Language requirement: Node.js
 - Database requirement: MongoDB
 
-1. **Create a Cron job(hourly) to grab the most popular videos(video id, name, views, desc, thumbnail) for every hour of Hong Kong from YouTube to Database.**
+1. **Create a Cron job(hourly) to grab the most popular videos(video id, name, views, desc, thumbnail) of Hong Kong for every hour from YouTube to Database.**
 
     Reference For getting the most popular video:
     https://www.googleapis.com/youtube/v3/videos?part=snippet&chart=mostPopular&regionCode=HK&maxResults=10&key=API_KEY
