@@ -10,7 +10,7 @@
 
     [Read More](https://developers.google.com/youtube/v3/docs/videos/list)
 
-2. **A restful API for getting the videos from Database by Date & Hour e.g.2016112510 or 2016112518**
+2. **A RESTful API for getting the videos from Database by Date & Hour e.g.2016112510 or 2016112518**
 
 
 
