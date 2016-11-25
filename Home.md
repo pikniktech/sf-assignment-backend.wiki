@@ -4,13 +4,7 @@
 - Database requirement: MongoDB
 
 1. Create a Cron job(hourly, scheduled at 12pm, 1pm...etc) to grab the information from **most popular videos** of **Hong Kong** from YouTube.
-Grab the following information from the result, create a table and put all these information in the database.
-
-* video id
-* name
-* views 
-* desc 
-* thumbnail
+Grab the following information (video id, name, views, desc, thumbnail) from the result, create a table and put all these information in the database.
 
     Reference For getting the most popular video:
     https://www.googleapis.com/youtube/v3/videos?part=snippet&chart=mostPopular&regionCode=HK&maxResults=10&key=API_KEY
