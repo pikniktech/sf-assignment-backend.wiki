@@ -3,7 +3,7 @@
 - Language requirement: Node.js
 - Database requirement: MongoDB
 
-1. Create a Cron job(hourly, scheduled at 12pm, 1pm...etc) to grab the information from **most popular videos** of **Hong Kong** from YouTube.
+1. Create a **Cron job**(hourly, scheduled at 12pm, 1pm...etc) to grab the information from **most popular videos** of **Hong Kong** from YouTube.
 Grab the following information (id, title, views, description, thumbnail) from the result, create a table and put all these information in the database.
 
     Reference For getting the most popular video:
